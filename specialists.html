@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <title>Три Сестры</title>
+
+</head>
+<body>
+    <header class="header">
+        <div class="header__top">
+            <div class="container">
+                <div class="header__inner">
+                    <div class="header__inner-address">
+                        <div class="header__inner-item">
+                            <img src="images/icon_gps.svg" alt="" class="gps-icon">
+                            <span class="item__text">Москва, пос. Сосенское, Скандинавский бульвар, 23, корп. 2</span>
+                        </div>
+                        <div class="header__inner-item">
+                            <img src="images/icon_gps.svg" alt="" class="gps-icon">
+                            <span class="item__text">Москва, пос. Коммунарка, ул. Липовый Парк, д. 4 к. 3</span>
+                        </div>
+                    </div>
+                    <svg class="logo" width="180" height="112" viewBox="0 0 180 112">
+                        <use href="images/logo.svg#logo"></use>
+                    </svg>
+                    <div class="header__inner-contacts">
+                        <div class="contact__items">
+                            <div class="contact__item">
+                                <img src="images/07_icon_mail.svg" alt="">
+                                <p class="email__address">npgugal@gmail.com</p>
+                            </div>
+                            <div class="contact__item">
+                                <img src="images/icon_phone.svg" alt="">
+                                <p class="phone__number">+7(495)150-53-04</p>
+                            </div>
+                        </div>
+                        <a class="sign-up">
+                            <span>Записаться</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M6.30288 1.12943L14.1431 1.00012C14.6242 0.992186 15.0078 1.37578 14.9999 1.85689L14.8706 9.69712C14.8626 10.1782 14.4662 10.5747 13.9851 10.5826C13.504 10.5906 13.1204 10.207 13.1283 9.72585L13.2229 3.98873L2.81748 14.3942C2.48289 14.7288 1.94042 14.7288 1.60583 14.3942C1.27124 14.0596 1.27124 13.5171 1.60583 13.1825L12.0113 2.77708L6.27415 2.8717C5.79303 2.87964 5.40944 2.49605 5.41738 2.01493C5.42531 1.53382 5.82177 1.13736 6.30288 1.12943Z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="menu__wrapper container">
+            <ul class="header__menu">
+                <li class="menu__item"><a href="index.html" class="menu__item-link">Главная</a></li>
+                <li class="menu__item"><a href="#" class="menu__item-link">О клинике</a></li>
+                <li class="menu__item">
+                    <a href="procedure.html" class="menu__item-link">Процедуры и консультации</a>
+                    <!-- <svg class="menu__item-arrow" width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6.75002 9C6.68734 9.00007 6.62526 8.98716 6.56735 8.96202C6.50945 8.93688 6.45685 8.9 6.41259 8.8535L1.63987 3.85353C1.45338 3.65815 1.45338 3.34178 1.63987 3.14653C1.82636 2.95128 2.12836 2.95116 2.31473 3.14653L6.75002 7.79301L11.1853 3.14653C11.3718 2.95116 11.6738 2.95116 11.8602 3.14653C12.0465 3.3419 12.0467 3.65828 11.8602 3.85353L7.08745 8.8535C7.04319 8.9 6.9906 8.93688 6.93269 8.96202C6.87478 8.98716 6.8127 9.00007 6.75002 9Z" fill="#353139"/>
+                    </svg> -->
+                </li>
+                <li class="menu__item"><a href="#" class="menu__item-link">Наши специалисты</a></li>
+                <li class="menu__item"><a href="#" class="menu__item-link">Документы и лицензии</a></li>
+                <li class="menu__item"><a href="#" class="menu__item-link">Наши работы</a></li>
+                <li class="menu__item"><a href="#" class="menu__item-link">Интерьеры</a></li>
+                <li class="menu__item"><a href="#" class="menu__item-link">Отзывы</a></li>
+                <li class="menu__item"><a href="#" class="menu__item-link">Контакты</a></li>
+            </ul>
+        </div>
+    </header>
+    
+    <main class="main">
+        <section class="doctor-page">
+            <div class="container">
+                <div class="doctor-page__wrapper">
+                    <div class="doctor-page__img">
+                        <img class="doctor__img" src="images/photo_head_doctor.jpg" alt="">
+                    </div>
+                    <div class="doctor-page__content">
+                        <div class="doctor-page__content-head">
+                            <div class="doctor-page__content-title">АННА АГРОН</div>
+                            <div class="doctor-page__content-period">СТАЖ: 20 ЛЕТ</div>
+                        </div>
+                        <p class="doctor-page__content-subtitle">Специализация</p>
+                        <div class="doctor-page__content-text__bold">Главный врач, косметолог, дерматовенеролог, дерматокосметолог, лазеротерапевт,
+                            специалист по инъекционным методикам</div>
+                        <div class="doctor-page__content-text">
+                            <p>В 1997 году с красным дипломом закончила педиатрический факультет РГМУ им. Пирогова.</p>
+                            <p>В 1999 году - ординатуру лечебного факультета РГМУ по специальности дерматовенерология. 5 лет работала дерматологом на приеме в КВД №7. </p>
+                            <p>C 2004 года работает врачом-дерматокосметологом. Международные стажировки в Италии и Швеции.</p>
+                            <p>В 2019 году стажировка по лазерным технологиям на Asclepion Laser Technology в Йене Германия.</p>
+                            <p>Дипломированный врач лазеротерапевт, специалист по инъекционным методикам с многолетним стажем.</p>
+                        </div>
+                        <a href="#" class="content__btn">
+                            <span>Записаться на консультацию</span>
+                            <img src="images/icon_arrow_up.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sert">
+            <div class="sert__wrapper">
+                <div class="container">
+                    <div class="title">МОИ СЕРТИФИКАТЫ</div>
+                </div>
+                <div class="documents__wrapper">
+                    <div class="arrow arrow-prev">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 12C5.99987 12.1253 6.02568 12.2495 6.07596 12.3653C6.12624 12.4811 6.2 12.5863 6.293 12.6748L16.2929 22.2203C16.6837 22.5932 17.3164 22.5932 17.7069 22.2203C18.0974 21.8473 18.0977 21.2433 17.7069 20.8705L8.41399 12L17.7069 3.12938C18.0977 2.75639 18.0977 2.1524 17.7069 1.77965C17.3162 1.4069 16.6834 1.40667 16.2929 1.77965L6.293 11.3251C6.2 11.4136 6.12624 11.5188 6.07596 11.6346C6.02568 11.7504 5.99987 11.8746 6 12Z"/>
+                        </svg>
+                    </div>
+                    <div class="swiper documents" id="documnets">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide document"><img src="images/certificate_1.jpg" alt=""></div>
+                            <div class="swiper-slide document"><img src="images/certificate_2.jpg" alt=""></div>
+                            <div class="swiper-slide document"><img src="images/certificate_3.jpg" alt=""></div>
+                            <div class="swiper-slide document"><img src="images/certificate_4.png" alt=""></div>
+                            <div class="swiper-slide document"><img src="images/certificate_5.jpg" alt=""></div>
+                            <div class="swiper-slide document"><img src="images/certificate_6.jpg" alt=""></div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                    <div class="arrow arrow-next">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 12C18.0001 12.1253 17.9743 12.2495 17.924 12.3653C17.8738 12.4811 17.8 12.5863 17.707 12.6748L7.70705 22.2203C7.31631 22.5932 6.68356 22.5932 6.29306 22.2203C5.90256 21.8473 5.90231 21.2433 6.29306 20.8705L15.586 12L6.29306 3.12938C5.90231 2.75639 5.90231 2.1524 6.29306 1.77965C6.68381 1.4069 7.31656 1.40667 7.70705 1.77965L17.707 11.3251C17.8 11.4136 17.8738 11.5188 17.924 11.6346C17.9743 11.7504 18.0001 11.8746 18 12Z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews">
+            <div class="container">
+                <div class="title">ОТЗЫВЫ О ВРАЧЕ</div>
+            </div>
+            <div class="reviews__wrapper">
+                <div class="arrow arrow-prev">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 12C5.99987 12.1253 6.02568 12.2495 6.07596 12.3653C6.12624 12.4811 6.2 12.5863 6.293 12.6748L16.2929 22.2203C16.6837 22.5932 17.3164 22.5932 17.7069 22.2203C18.0974 21.8473 18.0977 21.2433 17.7069 20.8705L8.41399 12L17.7069 3.12938C18.0977 2.75639 18.0977 2.1524 17.7069 1.77965C17.3162 1.4069 16.6834 1.40667 16.2929 1.77965L6.293 11.3251C6.2 11.4136 6.12624 11.5188 6.07596 11.6346C6.02568 11.7504 5.99987 11.8746 6 12Z" fill="#353139"/>
+                    </svg> 
+                </div>
+                <div class="swiper review">
+                    <div class="swiper-wrapper reviews__items">
+                        <div class="swiper-slide reviews__item">
+                            <div class="reviews__item-top">
+                                <img src="images/photo.jpg" alt="">
+                                <div class="reviews__item-top__content">
+                                    <div class="reviews__item-top__name">Татьяна С.</div>
+                                    <div class="reviews__item-top__date">3 дня назад</div>
+                                    <div class="reviews__item-top__stars"></div>
+                                </div>
+                            </div>
+                            <div class="reviews__item-text">
+                                Очень рада, что попала к Анне Агрон! Делала у неё
+                                курс пилингов и уходовых процедур. Результат
+                                превзошел все ожидания — кожа стала заметно
+                                свежее, ровнее, исчезли мелкие несовершенства. Анна
+                                очень внимательный и аккуратный специалист, всегда
+                                подробно объясняет каждый этап процедуры.
+                                Чувствуешь себя в надежных руках. Спасибо
+                                за профессионализм и прекрасный результат!
+                            </div>
+                        </div>
+                        <div class="swiper-slide reviews__item">
+                            <div class="reviews__item-top">
+                                <img src="images/photo1.jpg" alt="">
+                                <div class="reviews__item-top__content">
+                                    <div class="reviews__item-top__name">Елена К.</div>
+                                    <div class="reviews__item-top__date">3 дня назад</div>
+                                    <div class="reviews__item-top__stars"></div>
+                                </div>
+                            </div>
+                            <div class="reviews__item-text">
+                                Анна Агрон — настоящий профессионал своего дела.
+                                Пришла к ней с проблемой сухости и шелушения кожи,
+                                и она не просто провела стандартную процедуру,
+                                а тщательно разобралась в причинах. Подобрала
+                                индивидуальный уход, который мне идеально подошел.
+                                Очень ценю её честность и то, что она не навязывает
+                                лишних услуг. У Анны есть уникальная способность
+                                слушать и слышать клиента. Смело рекомендую!
+                            </div>
+                        </div>    
+                        <div class="swiper-slide reviews__item">
+                            <div class="reviews__item-top">
+                                <img src="images/photo2.jpg" alt="">
+                                <div class="reviews__item-top__content">
+                                    <div class="reviews__item-top__name">Мария П.</div>
+                                    <div class="reviews__item-top__date">3 дня назад</div>
+                                    <div class="reviews__item-top__stars"></div>
+                                </div>
+                            </div>
+                            <div class="reviews__item-text">
+                                Анна — не просто косметолог, а настоящий мастер!
+                                Помимо видимых результатов после каждой
+                                процедуры, мне очень нравится сама атмосфера
+                                на приеме. Всегда позитивно, доброжелательно
+                                и очень комфортно. Я делала у неё контурную пластику
+                                губ, и результат получился очень естественным, именно
+                                таким, как я хотела. Большое спасибо за золотые руки
+                                и чуткое отношение к клиентам!
+                            </div>
+                        </div>
+                        <div class="swiper-slide reviews__item">
+                            <div class="reviews__item-top">
+                                <img src="images/photo2.jpg" alt="">
+                                <div class="reviews__item-top__content">
+                                    <div class="reviews__item-top__name">Мария П.</div>
+                                    <div class="reviews__item-top__date">3 дня назад</div>
+                                    <div class="reviews__item-top__stars"></div>
+                                </div>
+                            </div>
+                            <div class="reviews__item-text">
+                                Анна — не просто косметолог, а настоящий мастер!
+                                Помимо видимых результатов после каждой
+                                процедуры, мне очень нравится сама атмосфера
+                                на приеме. Всегда позитивно, доброжелательно
+                                и очень комфортно. Я делала у неё контурную пластику
+                                губ, и результат получился очень естественным, именно
+                                таким, как я хотела. Большое спасибо за золотые руки
+                                и чуткое отношение к клиентам!
+                            </div>
+                        </div>
+                        <div class="swiper-slide reviews__item">
+                            <div class="reviews__item-top">
+                                <img src="images/photo2.jpg" alt="">
+                                <div class="reviews__item-top__content">
+                                    <div class="reviews__item-top__name">Мария П.</div>
+                                    <div class="reviews__item-top__date">3 дня назад</div>
+                                    <div class="reviews__item-top__stars"></div>
+                                </div>
+                            </div>
+                            <div class="reviews__item-text">
+                                Анна — не просто косметолог, а настоящий мастер!
+                                Помимо видимых результатов после каждой
+                                процедуры, мне очень нравится сама атмосфера
+                                на приеме. Всегда позитивно, доброжелательно
+                                и очень комфортно. Я делала у неё контурную пластику
+                                губ, и результат получился очень естественным, именно
+                                таким, как я хотела. Большое спасибо за золотые руки
+                                и чуткое отношение к клиентам!
+                            </div>
+                        </div>          
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <div class="arrow arrow-next">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 12C18.0001 12.1253 17.9743 12.2495 17.924 12.3653C17.8738 12.4811 17.8 12.5863 17.707 12.6748L7.70705 22.2203C7.31631 22.5932 6.68356 22.5932 6.29306 22.2203C5.90256 21.8473 5.90231 21.2433 6.29306 20.8705L15.586 12L6.29306 3.12938C5.90231 2.75639 5.90231 2.1524 6.29306 1.77965C6.68381 1.4069 7.31656 1.40667 7.70705 1.77965L17.707 11.3251C17.8 11.4136 17.8738 11.5188 17.924 11.6346C17.9743 11.7504 18.0001 11.8746 18 12Z" fill="#353139"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio">
+            <div class="portfolio__wrapper">
+                    <div class="portfolio__title title">ПОРТФОЛИО</div>
+                    <div class="portfolio__items">
+                        <div class="portfolio__item">
+                            <img src="images/portfolio/photo_ga1.jpg" alt="">
+                        </div>
+                        <div class="portfolio__item">
+                            <img src="images/portfolio/photo_ga2.jpg" alt="">
+                        </div>
+                        <div class="portfolio__item">
+                            <img src="images/portfolio/photo_ga3.jpg" alt="">
+                        </div>
+                        <div class="portfolio__item">
+                            <img src="images/portfolio/photo_ga4.jpg" alt="">
+                        </div>
+                        <div class="portfolio__item">
+                            <img src="images/portfolio/photo_ga5.jpg" alt="">
+                        </div>
+                        <div class="portfolio__item">
+                            <img src="images/portfolio/photo_ga6.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="doctors-section">
+            <div class="container">
+                <div class="title">ВРАЧИ НАШЕЙ КЛИНИКИ</div>
+            </div>
+            <div class="doctors__container">
+                <div class="arrow arrow-prev">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 12C5.99987 12.1253 6.02568 12.2495 6.07596 12.3653C6.12624 12.4811 6.2 12.5863 6.293 12.6748L16.2929 22.2203C16.6837 22.5932 17.3164 22.5932 17.7069 22.2203C18.0974 21.8473 18.0977 21.2433 17.7069 20.8705L8.41399 12L17.7069 3.12938C18.0977 2.75639 18.0977 2.1524 17.7069 1.77965C17.3162 1.4069 16.6834 1.40667 16.2929 1.77965L6.293 11.3251C6.2 11.4136 6.12624 11.5188 6.07596 11.6346C6.02568 11.7504 5.99987 11.8746 6 12Z" fill="#353139"/>
+                    </svg> 
+                </div>
+                <div class="swiper doctors" >
+                    <div class="swiper-wrapper">
+                        <a href="#" class="swiper-slide doctors__item">
+                            <div class="doctors__item-img">
+                                <img class="doctors-img" src="images/circle.jpg" alt="">
+                            </div>
+                            <h6 class="doctors__item-name">Калашникова Мария Владимировна</h6>
+                            <p class="doctors__item-role">Косметолог</p>
+                        </a>
+                        <a href="#" class="swiper-slide doctors__item">
+                            <div class="doctors__item-img">
+                                <img class="doctors-img" src="images/circle1.jpg" alt="">
+                            </div>
+                            <div class="doctors__item-name">Калашникова Мария Владимировна</div>
+                            <div class="doctors__item-role">Косметолог</div>
+                        </a>
+                        <a href="#" class="swiper-slide doctors__item">
+                            <div class="doctors__item-img">
+                                <img class="doctors-img" src="images/circle2.jpg" alt="">
+                            </div>
+                            <div class="doctors__item-name">Калашникова Мария Владимировна</div>
+                            <div class="doctors__item-role">Косметолог</div>
+                        </a>
+                        <a href="#" class="swiper-slide doctors__item">
+                            <div class="doctors__item-img">
+                                <img class="doctors-img" src="images/circle.jpg" alt="">
+                            </div>
+                            <div class="doctors__item-name">Калашникова Мария Владимировна</div>
+                            <div class="doctors__item-role">Косметолог</div>
+                        </a>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <div class="arrow arrow-next">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 12C18.0001 12.1253 17.9743 12.2495 17.924 12.3653C17.8738 12.4811 17.8 12.5863 17.707 12.6748L7.70705 22.2203C7.31631 22.5932 6.68356 22.5932 6.29306 22.2203C5.90256 21.8473 5.90231 21.2433 6.29306 20.8705L15.586 12L6.29306 3.12938C5.90231 2.75639 5.90231 2.1524 6.29306 1.77965C6.68381 1.4069 7.31656 1.40667 7.70705 1.77965L17.707 11.3251C17.8 11.4136 17.8738 11.5188 17.924 11.6346C17.9743 11.7504 18.0001 11.8746 18 12Z" fill="#353139"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="footer__block">
+                    <div class="footer__block-title">УСЛУГИ</div>
+                    <ul class="footer__menu">
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Клиника</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Онлайн-витрина</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Дневной стационар</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Учебный центр</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Красивое лицо всегда</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Исследование</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Фонд "Говори на английском"</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer__block">
+                    <div class="footer__block-title">МЕНЮ</div>
+                    <ul class="footer__menu">
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">О клинике</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Онлайн-витрина</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Наши специалисты</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Документы и лицензия</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Наши работы</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Интерьеры</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Отзывы</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer__block">
+                    <div class="footer__block-title">ИНФОРМАЦИЯ</div>
+                    <ul class="footer__menu">
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Блог</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Контакты</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Политика конфиденциальности</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Политика организации</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Авторские права</a>
+                        </li>
+                        <li class="footer__menu-item">
+                            <a href="#" class="footer__menu-item__link">Юридическая информация</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer__block">
+                    <div class="footer__block-title">ТРИ СЕСТРЫ СКАНДИНАВИЯ</div>
+                    <div class="footer__block-address">
+                        <img src="images/icon_gpsDark.svg" alt="Gps">
+                        <span>Москва, пос. Сосенское, Скандинавский бульвар, 23, корп. 2</span>
+                    </div>
+                    <div class="footer__block-title">ТРИ СЕСТРЫ ЛИПОВЫЙ САД</div>
+                    <div class="footer__block-address">
+                        <img src="images/icon_gpsDark.svg" alt="Gps">
+                        <span>Москва, пос. Коммунарка, ул. Липовый Парк, д. 4 к. 3</span>
+                    </div>
+                    <a class="footer__block-address" href="#">
+                        <img src="images/icon_phoneDark.svg" alt="Phone">
+                        <span>+7(495)150-53-04</span>
+                    </a>
+                    <a class="footer__block-address" href="#">
+                        <img src="images/07_icon_mailDark.svg" alt="Email">
+                        <span>npgugal@gmail.com</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <div class="footer__bottom-text">© 2017-2025  «ТРИ СЕСТРЫ» Все права защищены!</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</body>
+</html>

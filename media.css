@@ -1,0 +1,413 @@
+/* === max-width: 1024px (Tablets Landscape) === */
+@media (max-width: 1024px) {
+    .container {
+        max-width: 960px;
+    }
+
+    /* Header */
+    .header__inner {
+        flex-wrap: wrap;
+    }
+
+    .header__inner-address,
+    .header__inner-contacts {
+        flex: 1 1 50%;
+    }
+
+    .header__menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .top__contacts {
+        flex-direction: row;
+        justify-content: flex-end;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    /* Banner */
+    .banner__content {
+        margin-left: 150px;
+        width: 400px;
+    }
+
+    .content__title {
+        width: 100%;
+        font-size: 36px;
+        line-height: 42px;
+    }
+
+    /* Doctor Section */
+    .doctor__inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .doctor__inner-img {
+        max-width: 400px;
+    }
+
+    .doctor__img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Services Grid */
+    .services__item:nth-child(3) {
+        height: 380px;
+    }
+
+    /* Gallery */
+    .gallery__item {
+        height: 250px;
+    }
+
+    /* Doctor Page */
+    .doctor-page__wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .doctor-page__img {
+        max-width: 400px;
+    }
+
+    .doctor__img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Clean Section */
+    .clean__wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .clean__img img {
+        width: 100%;
+        height: auto;
+        max-width: 400px;
+    }
+
+    /* Prices */
+    .price__item {
+        max-width: 100%;
+    }
+
+    /* Footer */
+    .footer-wrapper {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .footer__block {
+        flex: 1 1 calc(50% - 20px);
+        min-width: 200px;
+    }
+}
+
+/* === max-width: 768px (Tablets Portrait) === */
+@media (max-width: 768px) {
+    .container {
+        max-width: 720px;
+    }
+
+    /* Header */
+    .header__top {
+        padding: 8px 0;
+    }
+
+    .header__inner {
+        justify-content: center !important;
+    }
+
+    .header__inner-address,
+    .header__inner-contacts {
+        /* flex: 1 1 100%; */
+        /* text-align: center; */
+        display: none !important;
+    }
+
+    .header__inner-item {
+        justify-content: center;
+    }
+
+    .top__contacts {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .contact__items {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .sign-up {
+        width: 100%;
+        max-width: 300px;
+        margin: 10px auto 0;
+        padding: 15px 30px;
+    }
+
+    /* Menu */
+    .menu__wrapper {
+        padding: 15px 0;
+    }
+
+    /* Banner */
+    .banner {
+        margin-bottom: 60px;
+    }
+
+    .banner__wrapper {
+        height: 500px;
+        border-bottom-right-radius: 80px;
+        border-bottom-left-radius: 80px;
+    }
+
+    .banner__content {
+        margin: 100px auto 0;
+        width: 90%;
+        max-width: 350px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .content__title {
+        font-size: 32px;
+        line-height: 38px;
+    }
+
+    .content__btn {
+        margin-top: 20px;
+        padding: 15px 35px;
+    }
+
+    /* Sections spacing */
+    .services-section,
+    .doctor,
+    .gallery-section,
+    .doctor-page,
+    .reviews,
+    .portfolio,
+    .doctors-section,
+    .clean,
+    .results-section,
+    .prices,
+    .other-services {
+        margin-bottom: 60px;
+        padding: 60px 0;
+    }
+
+    .doctor-wrapper,
+    .sert__wrapper {
+        padding: 60px 0;
+    }
+
+    /* Services Grid */
+    .services {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .services__item {
+        height: 200px;
+        grid-column: span 1 !important;
+        grid-row: span 1 !important;
+    }
+
+    .services__item:nth-child(7) {
+        height: 200px;
+    }
+
+    /* Gallery Grid */
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery__item {
+        grid-column: span 1 !important;
+        grid-row: span 1 !important;
+        height: 250px;
+    }
+
+    .gallery__btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Doctor Page */
+    .doctor-page__content-head {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .doctor-page__content-period {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    /* Portfolio Grid */
+    .portfolio__items {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio__item {
+        grid-column: span 1 !important;
+        grid-row: span 1 !important;
+    }
+
+    /* Results */
+    .results {
+        justify-content: center;
+    }
+
+    .results__item {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Prices */
+    .price__item {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .price__item-info {
+        text-align: center;
+    }
+
+    /* Other Services */
+    .other {
+        justify-content: center;
+    }
+
+    .other__item {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .other__item-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Footer */
+    .footer-wrapper {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer__block-address {
+        justify-content: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Typography */
+    .doctor__inner-title,
+    .gallery__title,
+    .doctor-page__content-title,
+    .clean__content-title,
+    .title {
+        font-size: 32px;
+        line-height: 38px;
+    }
+
+    .doctor__inner-subtitle,
+    .gallery__subtitle {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    /* Swiper arrows */
+    .arrow {
+        width: 44px;
+        height: 44px;
+    }
+
+    .doctors__container,
+    .reviews__wrapper,
+    .documents__wrapper {
+        gap: 15px;
+        padding: 0 10px;
+    }
+}
+
+/* === max-width: 480px (Mobile) === */
+@media (max-width: 480px) {
+    /* Banner */
+    .banner__wrapper {
+        height: 400px;
+        border-bottom-right-radius: 60px;
+        border-bottom-left-radius: 60px;
+    }
+
+    .banner__content {
+        margin-top: 80px;
+    }
+
+    .content__title {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    /* Buttons */
+    .content__btn,
+    .sign-up,
+    .doctor__inner-btn,
+    .gallery__btn {
+        padding: 12px 25px;
+        height: 50px;
+        font-size: 14px;
+    }
+
+    /* Doctor images */
+    .doctor__inner-img,
+    .doctor-page__img,
+    .clean__img {
+        max-width: 300px;
+        padding: 8px;
+    }
+
+    /* Section padding adjustments */
+    .services-section,
+    .doctor,
+    .gallery-section,
+    .doctor-page,
+    .reviews,
+    .portfolio,
+    .doctors-section,
+    .clean,
+    .results-section,
+    .prices,
+    .other-services {
+        margin-bottom: 40px;
+        padding: 40px 0;
+    }
+
+    .doctor-wrapper,
+    .sert__wrapper {
+        padding: 40px 0;
+    }
+
+    /* Text adjustments */
+    .item__text,
+    .email__address {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .phone__number {
+        font-size: 14px;
+    }
+}
