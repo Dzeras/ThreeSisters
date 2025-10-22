@@ -189,7 +189,7 @@ body {
 }
 
 .banner__wrapper {
-    background-image: url(/images/photo_head.svg);
+    background-image: url(./images/photo_head.svg);
     background-repeat: no-repeat;
     background-size: cover;
 
